@@ -1,0 +1,38 @@
+# Test Plan – Visual Novel “Nine Sols”
+
+## 1. Objective
+Ensure the visual novel works correctly in terms of story logic, UI flow and basic performance.
+
+## 2. Scope
+- In scope: UI, dialogue system, branching logic,sound, background changes.
+- Out of scope: localization, performance optimization.
+
+## 3. Types of Testing
+- Functional testing
+- UI testing
+- Regression testing
+- Exploratory testing
+
+## 4. Tools
+- Trello (bug tracking)
+- Google Sheets (test cases)
+- OBS (video capture)
+- GitHub (repository)
+
+## 5. Environment
+- Platform: Windows 11
+- Unity build version: []
+- Screen resolution: 2560x1440
+
+## 6. Test Schedule
+- Initial functional testing: []
+- Regression after fixes: []
+
+## 7. Roles
+- Tester: Danil Fedosenko
+- Developer: Danil Fedosenko & Nikita Kislianskih
+
+## 8. Deliverables
+- Test Cases
+- Bug Reports
+- Test Report
