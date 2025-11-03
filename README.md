@@ -10,7 +10,7 @@ This repository contains all QA documentation and deliverables for the project.
 ## 🧠 QA Management Tools
 All test cases and bug tracking are managed via **ClickUp**.
 
-🔗 [ClickUp QA Board (read-only view)]([])
+🔗 [ClickUp QA Board (read-only view)](https://sharing.clickup.com/90151894365/b/h/6-901517178908-2/3ddf9d2f9be747b)
 
 ---
 
