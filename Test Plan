@@ -8,10 +8,10 @@ Ensure the visual novel works correctly in terms of story logic, UI flow and bas
 - Out of scope: localization, performance optimization.
 
 ## 3. Types of Testing
-- Functional testing
-- UI testing
-- Regression testing
-- Exploratory testing
+- **Functional testing** – checking that features work as expected.
+- **UI testing** – verifying layout and button interactions.
+- **Regression testing** – rechecking fixed bugs.
+- **Exploratory testing** – creative testing to find unexpected issues.
 
 ## 4. Tools
 - Trello (bug tracking)
@@ -20,9 +20,11 @@ Ensure the visual novel works correctly in terms of story logic, UI flow and bas
 - GitHub (repository)
 
 ## 5. Environment
-- Platform: Windows 11
-- Unity build version: []
-- Screen resolution: 2560x1440
+| Parameter | Value |
+|------------|--------|
+| Platform | Windows 11 |
+| Unity build version | [] |
+| Screen resolution | 2560x1440 |
 
 ## 6. Test Schedule
 - Initial functional testing: []
@@ -36,3 +38,6 @@ Ensure the visual novel works correctly in terms of story logic, UI flow and bas
 - Test Cases
 - Bug Reports
 - Test Report
+
+---
+_This document is part of QA Portfolio – Visual Novel “Nine Sols”_
