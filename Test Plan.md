@@ -14,7 +14,7 @@ Ensure the visual novel works correctly in terms of story logic, UI flow and bas
 - **Exploratory testing** – creative testing to find unexpected issues.
 
 ## 4. Tools
-- Trello (bug tracking)
+- ClickUp (bug tracking)
 - Google Sheets (test cases)
 - OBS (video capture)
 - GitHub (repository)
