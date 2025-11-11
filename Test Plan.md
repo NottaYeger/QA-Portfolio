@@ -23,7 +23,7 @@ Ensure the visual novel works correctly in terms of story logic, UI flow and bas
 | Parameter | Value |
 |------------|--------|
 | Platform | Windows 11 |
-| Unity build version | [] |
+| Unity build version | Unity 6000.2.8f1 |
 | Screen resolution | 2560x1440 |
 
 ## 6. Test Schedule
